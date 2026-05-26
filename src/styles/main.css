@@ -1,0 +1,7 @@
+/* ===== Imports ===== */
+@import "tailwindcss";
+
+/* ===== Root ===== */
+* {
+  font-family: "poppins" !important;
+}
